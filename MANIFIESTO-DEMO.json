@@ -1,0 +1,97 @@
+{
+ "tipo": "DATASET DEMO — registros SIMULADOS, estructura y conteos reales",
+ "aviso": "Ningun registro de este dataset es un dato real del SIGESE. Los asuntos, enlaces y dependencias son sinteticos (generados por src/make_fixture.py). Los conteos por servicio y estado SI son los de la auditoria del 17-dic-2026.",
+ "total_registros": 21388,
+ "lotes": 44,
+ "por_servicio": {
+  "plataforma-ug": 9115,
+  "difusion-interna": 5108,
+  "productos-graficos": 4231,
+  "cobertura": 1214,
+  "audiovisual": 238,
+  "transmision": 222,
+  "estrategias": 191,
+  "convocatoria-medios": 12,
+  "prensa": 812,
+  "entrevistas-radio-ug": 245
+ },
+ "por_estado": {
+  "nueva": 41,
+  "en_proceso": 16,
+  "en_espera": 169,
+  "completada": 20589,
+  "cancelada": 573
+ },
+ "por_servicio_y_estado": {
+  "plataforma-ug": {
+   "nueva": 5,
+   "en_proceso": 1,
+   "en_espera": 110,
+   "completada": 8947,
+   "cancelada": 52
+  },
+  "difusion-interna": {
+   "nueva": 3,
+   "en_proceso": 8,
+   "en_espera": 8,
+   "completada": 4949,
+   "cancelada": 140
+  },
+  "productos-graficos": {
+   "nueva": 4,
+   "en_espera": 17,
+   "completada": 4154,
+   "cancelada": 56
+  },
+  "cobertura": {
+   "nueva": 10,
+   "en_proceso": 1,
+   "en_espera": 7,
+   "completada": 1171,
+   "cancelada": 25
+  },
+  "audiovisual": {
+   "nueva": 7,
+   "en_proceso": 4,
+   "en_espera": 5,
+   "completada": 212,
+   "cancelada": 10
+  },
+  "transmision": {
+   "nueva": 8,
+   "en_espera": 3,
+   "completada": 189,
+   "cancelada": 22
+  },
+  "estrategias": {
+   "en_espera": 2,
+   "completada": 157,
+   "cancelada": 32
+  },
+  "convocatoria-medios": {
+   "nueva": 1,
+   "completada": 7,
+   "cancelada": 4
+  },
+  "prensa": {
+   "nueva": 3,
+   "en_proceso": 1,
+   "en_espera": 2,
+   "completada": 592,
+   "cancelada": 214
+  },
+  "entrevistas-radio-ug": {
+   "en_proceso": 1,
+   "en_espera": 15,
+   "completada": 211,
+   "cancelada": 18
+  }
+ },
+ "rechazados_en_origen": {
+  "total": 2,
+  "causa": "estado_ilegible_en_fuente",
+  "detalle": "Plataforma folios 9116 y 9117: en la referencia no traen estado legible; no viajan en el payload, llegan como rechazos conciliados."
+ },
+ "destino": "Dataset del DEMO que monta la Casa 1 en el sistema (ronda c). Sera REEMPLAZADO por la importacion verdadera cuando llegue la fuente real.",
+ "condicion_de_reemplazo": "El Paso 0 del corte (vaciado de datos de arranque) incluye este dataset demo completo: ningun registro demo sobrevive a la importacion real, porque comparte tripletas y folios con el mapa verdadero."
+}

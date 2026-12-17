@@ -1,0 +1,202 @@
+[
+ {
+  "folio_global": "CG-2026-001415",
+  "servicio_clave": "plataforma-ug",
+  "folio_origen": "1415",
+  "asunto": "Asunto sintético plataforma-ug 1415",
+  "enlace_nombre": "Enlace Sintético 40",
+  "dependencia": "Dependencia Sintética 40",
+  "estado_actual": "completada",
+  "fecha_origen": "2026-12-12",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "1415",
+   "Asunto": "Asunto sintético plataforma-ug 1415",
+   "Enlace": "Enlace Sintético 40",
+   "Dependencia": "Dependencia Sintética 40",
+   "Fecha": "2026-12-12",
+   "Estatus": "Completada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-009108",
+  "servicio_clave": "plataforma-ug",
+  "folio_origen": "9108",
+  "asunto": "Asunto sintético plataforma-ug 9108",
+  "enlace_nombre": "Enlace Sintético 36",
+  "dependencia": "Dependencia Sintética 36",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2021-01-10",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "9108",
+   "Asunto": "Asunto sintético plataforma-ug 9108",
+   "Enlace": "Enlace Sintético 36",
+   "Dependencia": "Dependencia Sintética 36",
+   "Fecha": "2021-01-10",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-009112",
+  "servicio_clave": "plataforma-ug",
+  "folio_origen": "9112",
+  "asunto": "Asunto sintético plataforma-ug 9112",
+  "enlace_nombre": "Enlace Sintético 40",
+  "dependencia": "Dependencia Sintética 40",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2025-05-14",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "9112",
+   "Asunto": "Asunto sintético plataforma-ug 9112",
+   "Enlace": "Enlace Sintético 40",
+   "Dependencia": "Dependencia Sintética 40",
+   "Fecha": "2025-05-14",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-009113",
+  "servicio_clave": "plataforma-ug",
+  "folio_origen": "9113",
+  "asunto": "Asunto sintético plataforma-ug 9113",
+  "enlace_nombre": "Enlace Sintético 41",
+  "dependencia": "Dependencia Sintética 41",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2026-06-15",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "9113",
+   "Asunto": "Asunto sintético plataforma-ug 9113",
+   "Enlace": "Enlace Sintético 41",
+   "Dependencia": "Dependencia Sintética 41",
+   "Fecha": "2026-06-15",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-009114",
+  "servicio_clave": "plataforma-ug",
+  "folio_origen": "9114",
+  "asunto": "Asunto sintético plataforma-ug 9114",
+  "enlace_nombre": "Enlace Sintético 42",
+  "dependencia": "Dependencia Sintética 42",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2021-07-16",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "9114",
+   "Asunto": "Asunto sintético plataforma-ug 9114",
+   "Enlace": "Enlace Sintético 42",
+   "Dependencia": "Dependencia Sintética 42",
+   "Fecha": "2021-07-16",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-009115",
+  "servicio_clave": "plataforma-ug",
+  "folio_origen": "9115",
+  "asunto": "Asunto sintético plataforma-ug 9115",
+  "enlace_nombre": "Enlace Sintético 43",
+  "dependencia": "Dependencia Sintética 43",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2022-08-17",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "9115",
+   "Asunto": "Asunto sintético plataforma-ug 9115",
+   "Enlace": "Enlace Sintético 43",
+   "Dependencia": "Dependencia Sintética 43",
+   "Fecha": "2022-08-17",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-014223",
+  "servicio_clave": "difusion-interna",
+  "folio_origen": "5108",
+  "asunto": "Asunto sintético difusion-interna 5108",
+  "enlace_nombre": "Enlace Sintético 35",
+  "dependencia": "Dependencia Sintética 35",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2023-09-06",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "5108",
+   "Asunto": "Asunto sintético difusion-interna 5108",
+   "Enlace": "Enlace Sintético 35",
+   "Dependencia": "Dependencia Sintética 35",
+   "Fecha": "2023-09-06",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-018453",
+  "servicio_clave": "productos-graficos",
+  "folio_origen": "4230",
+  "asunto": "Asunto sintético productos-graficos 4230",
+  "enlace_nombre": "Enlace Sintético 17",
+  "dependencia": "Dependencia Sintética 17",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2021-07-19",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "4230",
+   "Asunto": "Asunto sintético productos-graficos 4230",
+   "Enlace": "Enlace Sintético 17",
+   "Dependencia": "Dependencia Sintética 17",
+   "Fecha": "2021-07-19",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-018454",
+  "servicio_clave": "productos-graficos",
+  "folio_origen": "4231",
+  "asunto": "Asunto sintético productos-graficos 4231",
+  "enlace_nombre": "Enlace Sintético 18",
+  "dependencia": "Dependencia Sintética 18",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2022-08-20",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "4231",
+   "Asunto": "Asunto sintético productos-graficos 4231",
+   "Enlace": "Enlace Sintético 18",
+   "Dependencia": "Dependencia Sintética 18",
+   "Fecha": "2022-08-20",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ },
+ {
+  "folio_global": "CG-2026-019668",
+  "servicio_clave": "cobertura",
+  "folio_origen": "1214",
+  "asunto": "Asunto sintético cobertura 1214",
+  "enlace_nombre": "Enlace Sintético 11",
+  "dependencia": "Dependencia Sintética 11",
+  "estado_actual": "cancelada",
+  "fecha_origen": "2023-03-27",
+  "origen_tipo": "migracion",
+  "valores": {
+   "Folio": "1214",
+   "Asunto": "Asunto sintético cobertura 1214",
+   "Enlace": "Enlace Sintético 11",
+   "Dependencia": "Dependencia Sintética 11",
+   "Fecha": "2023-03-27",
+   "Estatus": "Cancelada",
+   "Observaciones": "Registro sintético de prueba — no es un dato real del SIGESE"
+  }
+ }
+]
